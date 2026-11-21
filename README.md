@@ -2,6 +2,8 @@
 
 # p2p
 
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/p2p&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/p2p&ref=main&action=edit)
+
 The `p2p` package provides a low-level networking abstraction for peer-to-peer communication in the Lux ecosystem.
 
 ## Installation
