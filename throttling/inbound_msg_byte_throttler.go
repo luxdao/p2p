@@ -9,13 +9,13 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	"lux.network/log"
+	"lux.network/metric"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/linked"
+	validators "lux.network/consensus/validator"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/node/utils/linked"
 )
 
 // See inbound_msg_throttler.go

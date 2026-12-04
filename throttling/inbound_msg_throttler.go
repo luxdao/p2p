@@ -6,12 +6,12 @@ package throttling
 import (
 	"context"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/p2p/tracker"
+	validators "lux.network/consensus/validator"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/p2p/tracker"
 )
 
 var _ InboundMsgThrottler = (*inboundMsgThrottler)(nil)

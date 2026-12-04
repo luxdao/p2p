@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 var _ Throttler = (*SlidingWindowThrottler)(nil)

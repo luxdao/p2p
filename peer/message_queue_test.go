@@ -12,8 +12,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/log"
-	"github.com/luxfi/p2p/message"
+	"lux.network/log"
+	"lux.network/p2p/message"
 )
 
 func TestMessageQueue(t *testing.T) {

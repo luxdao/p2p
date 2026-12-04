@@ -8,10 +8,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/node/utils/timer/mockable"
+	"lux.network/math/set"
+	"lux.network/node/utils/timer/mockable"
 
-	timerpkg "github.com/luxfi/node/utils/timer"
+	timerpkg "lux.network/node/utils/timer"
 )
 
 var (

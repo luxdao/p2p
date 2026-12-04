@@ -11,16 +11,16 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/node/utils/compression"
-	"github.com/luxfi/node/utils/ips"
-	"github.com/luxfi/p2p/message"
-	"github.com/luxfi/p2p/throttling"
-	luxtls "github.com/luxfi/tls"
-	"github.com/luxfi/util"
-	"github.com/luxfi/version"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/node/utils/compression"
+	"lux.network/node/utils/ips"
+	"lux.network/p2p/message"
+	"lux.network/p2p/throttling"
+	luxtls "lux.network/tls"
+	"lux.network/util"
+	"lux.network/version"
 )
 
 // FuzzPeerMessageHandling tests peer message handling with random data

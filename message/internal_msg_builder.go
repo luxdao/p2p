@@ -7,10 +7,10 @@ package message
 import (
 	"fmt"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/timer/mockable"
-	"github.com/luxfi/p2p/proto/pb/p2p"
-	"github.com/luxfi/version"
+	"lux.network/ids"
+	"lux.network/node/utils/timer/mockable"
+	"lux.network/p2p/proto/pb/p2p"
+	"lux.network/version"
 )
 
 var (

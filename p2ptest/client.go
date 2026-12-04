@@ -9,13 +9,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/p2p"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/p2p"
 )
 
 func NewSelfClient(t *testing.T, ctx context.Context, nodeID ids.NodeID, handler p2p.Handler) *p2p.Client {

@@ -18,20 +18,20 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/luxfi/log"
+	"lux.network/log"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/node/utils/bloom"
-	"github.com/luxfi/node/utils/ips"
-	"github.com/luxfi/node/utils/wrappers"
-	"github.com/luxfi/p2p/message"
-	"github.com/luxfi/p2p/proto/pb/p2p"
-	luxtls "github.com/luxfi/tls"
-	"github.com/luxfi/util"
-	"github.com/luxfi/version"
+	"lux.network/constants"
+	"lux.network/crypto/bls"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/node/utils/bloom"
+	"lux.network/node/utils/ips"
+	"lux.network/node/utils/wrappers"
+	"lux.network/p2p/message"
+	"lux.network/p2p/proto/pb/p2p"
+	luxtls "lux.network/tls"
+	"lux.network/util"
+	"lux.network/version"
 )
 
 const (

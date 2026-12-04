@@ -6,7 +6,7 @@ package p2p
 import (
 	"context"
 
-	"github.com/luxfi/ids"
+	"lux.network/ids"
 )
 
 // NodeSampler samples nodes in network

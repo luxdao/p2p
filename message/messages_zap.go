@@ -10,12 +10,12 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
-	"github.com/luxfi/node/utils/compression"
-	"github.com/luxfi/node/utils/timer/mockable"
-	"github.com/luxfi/p2p/proto/pb/p2p"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/metric"
+	"lux.network/node/utils/compression"
+	"lux.network/node/utils/timer/mockable"
+	"lux.network/p2p/proto/pb/p2p"
 )
 
 const (

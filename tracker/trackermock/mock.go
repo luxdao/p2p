@@ -6,7 +6,7 @@ package trackermock
 
 import (
 	"github.com/golang/mock/gomock"
-	"github.com/luxfi/p2p/tracker"
+	"lux.network/p2p/tracker"
 )
 
 // NewTracker creates a new mock tracker

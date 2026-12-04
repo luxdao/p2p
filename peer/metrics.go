@@ -10,9 +10,9 @@ import (
 	"errors"
 	"strconv"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 
-	"github.com/luxfi/p2p/message"
+	"lux.network/p2p/message"
 )
 
 const (

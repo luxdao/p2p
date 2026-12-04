@@ -4,18 +4,18 @@
 package throttling
 
 import (
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"testing"
 
-	"github.com/luxfi/mock/gomock"
+	"lux.network/mock/gomock"
 	"github.com/stretchr/testify/require"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/p2p/message"
-	"github.com/luxfi/p2p/message/messagemock"
+	validators "lux.network/consensus/validator"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/p2p/message"
+	"lux.network/p2p/message/messagemock"
 )
 
 func TestSybilOutboundMsgThrottler(t *testing.T) {

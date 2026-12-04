@@ -11,13 +11,13 @@ import (
 	"sync"
 	"time"
 
-	luxlog "github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	luxlog "lux.network/log"
+	"lux.network/metric"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/p2p"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/p2p"
 )
 
 const (

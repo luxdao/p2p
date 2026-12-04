@@ -10,10 +10,10 @@ import (
 	"sync"
 	"time"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
+	validators "lux.network/consensus/validator"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
 )
 
 var (

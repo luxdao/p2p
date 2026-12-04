@@ -11,9 +11,9 @@ import (
 	"net/netip"
 	"sync"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/node/utils/timer/mockable"
-	"github.com/luxfi/util"
+	"lux.network/crypto/bls"
+	"lux.network/node/utils/timer/mockable"
+	"lux.network/util"
 )
 
 // IPSigner will return a signedIP for the current value of our dynamic IP.

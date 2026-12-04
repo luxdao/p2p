@@ -16,7 +16,7 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	luxtls "github.com/luxfi/tls"
+	luxtls "lux.network/tls"
 )
 
 // TestSignedIP_ReplayAttackPrevention verifies that old timestamps

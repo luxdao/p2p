@@ -17,14 +17,14 @@ import (
 	"testing"
 	"time"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 	"golang.org/x/sync/errgroup"
 
 	_ "embed"
 
-	"github.com/luxfi/p2p/peer"
-	luxtls "github.com/luxfi/tls"
+	"lux.network/p2p/peer"
+	luxtls "lux.network/tls"
 )
 
 // 8192RSA_test.pem is used here because it's too expensive

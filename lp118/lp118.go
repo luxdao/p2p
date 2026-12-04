@@ -9,10 +9,10 @@ import (
 	"context"
 	"time"
 
-	"github.com/luxfi/consensus/core"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/p2p"
-	"github.com/luxfi/warp"
+	"lux.network/consensus/core"
+	"lux.network/ids"
+	"lux.network/p2p"
+	"lux.network/warp"
 )
 
 // HandlerID is the protocol identifier for LP118 warp message handlers.

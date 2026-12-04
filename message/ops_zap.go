@@ -9,8 +9,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/p2p/proto/pb/p2p"
+	"lux.network/math/set"
+	"lux.network/p2p/proto/pb/p2p"
 )
 
 // Op is an opcode

@@ -8,7 +8,7 @@
 package p2p
 
 import (
-	zap "github.com/luxfi/p2p/proto/zap/p2p"
+	zap "lux.network/p2p/proto/zap/p2p"
 )
 
 // Type aliases for ZAP encoding types

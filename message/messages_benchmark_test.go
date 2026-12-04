@@ -4,7 +4,7 @@
 package message
 
 import (
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"net"
 	"os"
 	"testing"
@@ -12,9 +12,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/compression"
-	"github.com/luxfi/p2p/proto/pb/p2p"
+	"lux.network/ids"
+	"lux.network/node/utils/compression"
+	"lux.network/p2p/proto/pb/p2p"
 )
 
 var (

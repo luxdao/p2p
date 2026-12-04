@@ -10,11 +10,11 @@ import (
 	"context"
 	"sync"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/node/utils/buffer"
-	"github.com/luxfi/p2p/message"
-	"github.com/luxfi/p2p/throttling"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/node/utils/buffer"
+	"lux.network/p2p/message"
+	"lux.network/p2p/throttling"
 )
 
 const initialQueueSize = 64

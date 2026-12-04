@@ -6,8 +6,8 @@ package p2p
 import (
 	"context"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
+	"lux.network/ids"
+	"lux.network/math/set"
 )
 
 // SendConfig configures how a gossip message is sent

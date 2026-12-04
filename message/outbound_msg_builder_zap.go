@@ -9,10 +9,10 @@ import (
 	"net/netip"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/compression"
-	"github.com/luxfi/node/utils/ips"
-	"github.com/luxfi/p2p/proto/pb/p2p"
+	"lux.network/ids"
+	"lux.network/node/utils/compression"
+	"lux.network/node/utils/ips"
+	"lux.network/p2p/proto/pb/p2p"
 )
 
 var _ OutboundMsgBuilder = (*outMsgBuilder)(nil)

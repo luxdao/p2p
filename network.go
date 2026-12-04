@@ -11,13 +11,13 @@ import (
 	"sync"
 	"time"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 
-	validators "github.com/luxfi/consensus/validator"
-	consensusversion "github.com/luxfi/consensus/version"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
+	validators "lux.network/consensus/validator"
+	consensusversion "lux.network/consensus/version"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
 )
 
 var (

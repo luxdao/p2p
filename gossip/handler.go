@@ -7,11 +7,11 @@ import (
 	"context"
 	"time"
 
-	luxlog "github.com/luxfi/log"
+	luxlog "lux.network/log"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/p2p"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/p2p"
 )
 
 // BloomChecker checks membership in a bloom filter

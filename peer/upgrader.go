@@ -11,10 +11,10 @@ import (
 	"errors"
 	"net"
 
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 
-	"github.com/luxfi/ids"
-	luxtls "github.com/luxfi/tls"
+	"lux.network/ids"
+	luxtls "lux.network/tls"
 )
 
 var (

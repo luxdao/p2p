@@ -6,9 +6,9 @@ package throttling
 import (
 	"sync"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
+	validators "lux.network/consensus/validator"
+	"lux.network/ids"
+	"lux.network/log"
 )
 
 // Used by the sybil-safe inbound and outbound message throttlers

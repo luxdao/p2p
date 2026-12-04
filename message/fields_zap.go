@@ -9,8 +9,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/p2p/proto/pb/p2p"
+	"lux.network/ids"
+	"lux.network/p2p/proto/pb/p2p"
 )
 
 var (

@@ -1,23 +1,23 @@
-module github.com/luxfi/p2p
+module lux.network/p2p
 
 go 1.27.1
 
 require (
 	github.com/golang/mock v1.7.0-rc.1
-	github.com/luxfi/consensus v1.36.81
-	github.com/luxfi/constants v1.6.2
-	github.com/luxfi/crypto v1.20.2
-	github.com/luxfi/ids v1.3.2
-	github.com/luxfi/log v1.4.3
-	github.com/luxfi/math v1.5.1
-	github.com/luxfi/metric v1.8.1
-	github.com/luxfi/mock v0.1.1
-	github.com/luxfi/node v1.36.15
-	github.com/luxfi/tls v1.1.1
-	github.com/luxfi/upgrade v1.0.3
-	github.com/luxfi/util v1.3.4
-	github.com/luxfi/version v1.0.1
-	github.com/luxfi/warp v1.24.1
+	lux.network/consensus v1.36.96
+	lux.network/constants v1.6.6
+	lux.network/crypto v1.20.14
+	lux.network/ids v1.3.5
+	lux.network/log v1.6.4
+	lux.network/math v1.5.4
+	lux.network/metric v1.11.4
+	lux.network/mock v0.2.1
+	lux.network/node v1.37.14
+	lux.network/tls v1.1.3
+	lux.network/upgrade v1.0.3
+	lux.network/util v1.3.6
+	lux.network/version v1.1.3
+	lux.network/warp v1.24.3
 	github.com/stretchr/testify v1.11.1
 	go.uber.org/mock v0.6.0
 	go.uber.org/zap v1.27.1
@@ -38,19 +38,19 @@ require (
 	github.com/grandcat/zeroconf v1.0.0 // indirect
 	github.com/holiman/uint256 v1.3.2 // indirect
 	github.com/klauspost/compress v1.18.6 // indirect
-	github.com/luxfi/accel v1.2.4 // indirect
-	github.com/luxfi/atomic v1.0.0 // indirect
-	github.com/luxfi/cache v1.3.1 // indirect
-	github.com/luxfi/container v0.2.2 // indirect
-	github.com/luxfi/filesystem v0.0.1 // indirect
-	github.com/luxfi/geth v1.20.2 // indirect
-	github.com/luxfi/math/big v0.1.0 // indirect
-	github.com/luxfi/mdns v0.1.1 // indirect
-	github.com/luxfi/pq v1.1.0 // indirect
-	github.com/luxfi/sampler v1.1.0 // indirect
-	github.com/luxfi/timer v1.1.1 // indirect
-	github.com/luxfi/validators v1.3.1 // indirect
-	github.com/luxfi/zap v1.2.6 // indirect
+	lux.network/accel v1.3.4 // indirect
+	lux.network/atomic v1.1.1 // indirect
+	lux.network/cache v1.3.6 // indirect
+	lux.network/container v0.2.6 // indirect
+	lux.network/filesystem v0.1.2 // indirect
+	lux.network/geth v1.20.4 // indirect
+	lux.network/math/big v0.1.1 // indirect
+	lux.network/mdns v0.2.2 // indirect
+	lux.network/pq v1.1.3 // indirect
+	lux.network/sampler v1.2.1 // indirect
+	lux.network/timer v1.1.1 // indirect
+	lux.network/validators v1.3.6 // indirect
+	lux.network/zap v1.2.12 // indirect
 	github.com/mattn/go-colorable v0.1.15 // indirect
 	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/miekg/dns v1.1.72 // indirect
@@ -69,4 +69,4 @@ require (
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
 
-exclude github.com/luxfi/const v1.4.1
+exclude lux.network/const v1.4.1

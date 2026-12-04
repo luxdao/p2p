@@ -14,7 +14,7 @@ import (
 	"errors"
 	"io"
 
-	luxtls "github.com/luxfi/tls"
+	luxtls "lux.network/tls"
 )
 
 var (

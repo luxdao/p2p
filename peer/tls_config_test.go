@@ -18,8 +18,8 @@ import (
 	"crypto/ed25519"
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/p2p/peer"
-	luxtls "github.com/luxfi/tls"
+	"lux.network/p2p/peer"
+	luxtls "lux.network/tls"
 )
 
 func TestValidateCertificate(t *testing.T) {

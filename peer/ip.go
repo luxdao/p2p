@@ -15,10 +15,10 @@ import (
 	"net/netip"
 	"time"
 
-	"github.com/luxfi/crypto/bls"
-	"github.com/luxfi/crypto/hash"
-	"github.com/luxfi/node/utils/wrappers"
-	luxtls "github.com/luxfi/tls"
+	"lux.network/crypto/bls"
+	"lux.network/crypto/hash"
+	"lux.network/node/utils/wrappers"
+	luxtls "lux.network/tls"
 )
 
 var (

@@ -11,9 +11,9 @@ import (
 	"go.uber.org/zap"
 	"golang.org/x/time/rate"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/metric"
 )
 
 var _ bandwidthThrottler = (*bandwidthThrottlerImpl)(nil)

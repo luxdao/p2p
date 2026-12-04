@@ -10,9 +10,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/p2p"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/p2p"
 )
 
 func TestClient_Gossip(t *testing.T) {

@@ -11,13 +11,13 @@ import (
 	"sync"
 	"time"
 
-	consensusversion "github.com/luxfi/consensus/version"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/metric"
+	consensusversion "lux.network/consensus/version"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/metric"
 
-	safemath "github.com/luxfi/math"
+	safemath "lux.network/math"
 )
 
 const (

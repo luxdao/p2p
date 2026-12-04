@@ -11,16 +11,16 @@ import (
 	"sync/atomic"
 	"time"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/consensus/validator/uptime"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/node/utils/timer/mockable"
-	"github.com/luxfi/p2p/message"
-	"github.com/luxfi/p2p/throttling"
-	"github.com/luxfi/p2p/tracker"
-	"github.com/luxfi/version"
+	validators "lux.network/consensus/validator"
+	"lux.network/consensus/validator/uptime"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/math/set"
+	"lux.network/node/utils/timer/mockable"
+	"lux.network/p2p/message"
+	"lux.network/p2p/throttling"
+	"lux.network/p2p/tracker"
+	"lux.network/version"
 )
 
 // InboundHandler handles inbound messages

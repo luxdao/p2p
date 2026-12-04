@@ -6,9 +6,9 @@ package message
 import (
 	"time"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/timer/mockable"
-	"github.com/luxfi/p2p/proto/pb/p2p"
+	"lux.network/ids"
+	"lux.network/node/utils/timer/mockable"
+	"lux.network/p2p/proto/pb/p2p"
 )
 
 var _ InboundMsgBuilder = (*inMsgBuilder)(nil)

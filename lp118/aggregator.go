@@ -6,9 +6,9 @@ package lp118
 import (
 	"context"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/log"
-	"github.com/luxfi/warp"
+	"lux.network/ids"
+	"lux.network/log"
+	"lux.network/warp"
 )
 
 // Client is the interface for making requests to peers.

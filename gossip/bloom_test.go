@@ -6,8 +6,8 @@ package gossip
 import (
 	"testing"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
+	"lux.network/ids"
+	"lux.network/metric"
 	"github.com/stretchr/testify/require"
 )
 

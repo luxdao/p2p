@@ -7,10 +7,10 @@
 package peer
 
 import (
-	"github.com/luxfi/ids"
-	"github.com/luxfi/math/set"
-	"github.com/luxfi/node/utils/bloom"
-	"github.com/luxfi/node/utils/ips"
+	"lux.network/ids"
+	"lux.network/math/set"
+	"lux.network/node/utils/bloom"
+	"lux.network/node/utils/ips"
 )
 
 // Network defines the interface that is used by a peer to help establish a well

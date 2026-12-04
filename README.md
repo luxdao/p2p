@@ -2,14 +2,14 @@
 
 # p2p
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/p2p&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/p2p&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/p2p&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/p2p&ref=main&action=edit)
 
 The `p2p` package provides a low-level networking abstraction for peer-to-peer communication in the Lux ecosystem.
 
 ## Installation
 
 ```bash
-go get github.com/luxfi/p2p
+go get lux.network/p2p
 ```
 
 ## Core Interfaces
@@ -64,7 +64,7 @@ Standard errors:
 Implements gossip protocols for efficient data propagation:
 
 ```go
-import "github.com/luxfi/p2p/gossip"
+import "lux.network/p2p/gossip"
 
 // Create a push gossiper
 gossiper := gossip.NewPushGossiper[MyGossipable](...)
@@ -78,7 +78,7 @@ gossiper.Gossip(ctx)
 Implements LP-118 warp message signature handling:
 
 ```go
-import "github.com/luxfi/p2p/lp118"
+import "lux.network/p2p/lp118"
 
 // Create a signature aggregator
 aggregator := lp118.NewSignatureAggregator(log, client)
@@ -92,7 +92,7 @@ msg, stake, total, err := aggregator.AggregateSignatures(ctx, message, justifica
 The `warp` package re-exports types from `p2p` for backward compatibility:
 
 ```go
-import "github.com/luxfi/warp"
+import "lux.network/warp"
 
 // warp.Error is an alias for p2p.Error
 // warp.Sender is an alias for p2p.Sender

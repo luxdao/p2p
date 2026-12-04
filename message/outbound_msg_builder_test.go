@@ -4,14 +4,14 @@
 package message
 
 import (
-	"github.com/luxfi/metric"
+	"lux.network/metric"
 	"testing"
 	"time"
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/compression"
+	"lux.network/ids"
+	"lux.network/node/utils/compression"
 )
 
 func Test_newOutboundBuilder(t *testing.T) {

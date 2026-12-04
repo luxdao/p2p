@@ -13,8 +13,8 @@ import (
 	"math/bits"
 	"sync"
 
-	"github.com/luxfi/ids"
-	"github.com/luxfi/metric"
+	"lux.network/ids"
+	"lux.network/metric"
 )
 
 const (

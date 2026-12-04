@@ -6,8 +6,8 @@ package message
 import (
 	"time"
 
-	"github.com/luxfi/metric"
-	"github.com/luxfi/node/utils/compression"
+	"lux.network/metric"
+	"lux.network/node/utils/compression"
 )
 
 var _ Creator = (*creator)(nil)

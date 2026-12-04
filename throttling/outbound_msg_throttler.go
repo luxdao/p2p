@@ -8,13 +8,13 @@ import (
 
 	"errors"
 
-	"github.com/luxfi/log"
-	"github.com/luxfi/metric"
+	"lux.network/log"
+	"lux.network/metric"
 
-	validators "github.com/luxfi/consensus/validator"
-	"github.com/luxfi/constants"
-	"github.com/luxfi/ids"
-	"github.com/luxfi/p2p/message"
+	validators "lux.network/consensus/validator"
+	"lux.network/constants"
+	"lux.network/ids"
+	"lux.network/p2p/message"
 )
 
 var (

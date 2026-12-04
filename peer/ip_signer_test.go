@@ -14,9 +14,9 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/crypto/bls/signer/localsigner"
-	luxtls "github.com/luxfi/tls"
-	"github.com/luxfi/util"
+	"lux.network/crypto/bls/signer/localsigner"
+	luxtls "lux.network/tls"
+	"lux.network/util"
 )
 
 func TestIPSigner(t *testing.T) {

@@ -7,8 +7,8 @@
 package peer
 
 import (
-	"github.com/luxfi/ids"
-	"github.com/luxfi/node/utils/sampler"
+	"lux.network/ids"
+	"lux.network/node/utils/sampler"
 )
 
 var _ Set = (*peerSet)(nil)
